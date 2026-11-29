@@ -118,7 +118,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   pkg = "github.com/go-images/ocr"
   url = "https://github.com/go-images/ocr"
   status = "ready"
-  blurb = "**Tesseract LSTM models in pure Go**: one line of text read with a greedy decode, `tessdata_fast` and `tessdata_best` alike, with **9 of 10** recorded lines identical to tesseract 5.5.4. Page layout and the PDF text layer are not there yet. [Docs](https://go-images.github.io/docs/main/ocr/)."
+  blurb = "**Tesseract LSTM models in pure Go**: a **page** of text read in order, as words or hOCR, with **10 of 10** recorded lines identical to tesseract 5.5.4 and a bounded input. The PDF pipeline is not there yet. [Docs](https://go-images.github.io/docs/main/ocr/)."
 
 # The hero's buttons, rendered by landingkit's cta.html in the kit's order.
 [[params.cta]]
